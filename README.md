@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Shivarajgouda Piddanagoudra — Portfolio
 
 A fully animated React.js portfolio built from your resume, using Vite.
@@ -51,3 +52,7 @@ src/
 React 18 + Vite, plain CSS (no framework), Devicon for skill logos, IntersectionObserver
 for scroll-reveal animations, and inline SVG `animateMotion` for the hero pipeline animation.
 No paid dependencies — `npm install` only pulls React, Vite and the React plugin.
+=======
+# ShivaRaj---Portfolio
+Personal Build Portfolio Website
+>>>>>>> 422e977847360ae1bf72737ca8fac34a3ed8906e
