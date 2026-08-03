@@ -63,7 +63,7 @@ export const projects = [
       { name: 'CSS3', icon: 'devicon-css3-plain colored' },
       { name: 'Vite', icon: 'devicon-vitejs-plain colored' },
       { name: 'GitHub', icon: 'devicon-github-original' },
-      { name: 'Cloudflare', icon: 'devicon-cloudflare-plain colored' },
+      { name: 'Cloudflare', icon: 'devicon-cloudflare-plain-wordmark' },
     ],
     tags: ['Portfolio', 'React.js', 'Cloudflare'],
   },
