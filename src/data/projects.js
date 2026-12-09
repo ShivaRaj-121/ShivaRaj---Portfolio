@@ -1,5 +1,27 @@
 export const projects = [
   {
+  id: 'printdrop',
+  year: '2026',
+  title: 'PrintDrop — Secure Print Job Submission Platform',
+  description:
+    'A full-stack application that lets customers send print jobs to local shops through QR code-based sessions, while shop owners review and manage submissions.',
+  points: [
+    'Built responsive React.js interfaces for customer uploads and shop-side print job management.',
+    'Developed Django REST Framework APIs for shop registration, customer sessions, uploads, and job management.',
+    'Implemented encrypted file storage using AES-256-GCM with a unique encryption key for each file.',
+    'Protected customer sessions by storing token hashes and added JWT authentication and shop-level access controls.',
+    'Added PDF, JPG, and PNG validation, print options, configurable 24-hour expiry, and automated cleanup of expired files.',
+  ],
+  stack: [
+    { name: 'React.js', icon: 'devicon-react-original colored' },
+    { name: 'Django REST', icon: 'devicon-django-plain colored' },
+    { name: 'Python', icon: 'devicon-python-plain colored' },
+    { name: 'JWT', icon: 'devicon-json-plain colored' },
+  ],
+  tags: ['AES-256-GCM', 'File Security', 'Print Management'],
+},
+
+  {
     id: 'health-ai',
     year: '2026',
     title: 'AI Health Prediction Patient Management System',
